@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>AnimeVerse</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <style>
+        /* YOUR STYLES APPLIED */
+        body {
+            background-image: linear-gradient(to right, crimson, navy);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular',
+                'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .navbar {
+            background-color: #003049 !important;
+        }
+
+        h2 {
+            color: orangered;
+        }
+
+        .btn-like {
+            background-color: #1d3557;
+            color: white;
+        }
+
+        .btn-share {
+            background-color: #2a9d8f;
+            color: white;
+        }
+
+        .btn-post {
+            background-color: #e63946;
+            color: white;
+        }
+
+        .btn-like:hover,
+        .btn-share:hover,
+        .btn-post:hover {
+            opacity: 0.85;
+        }
+
+        .card {
+            border-radius: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: white;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        .read-cartoon {
+            background-color: #1d3557;
+            color: white;
+        }
+
+        .read-movie {
+            background-color: #2a9d8f;
+            color: white;
+        }
+
+        .read-series {
+            background-color: #e63946;
+            color: white;
+        }
+
+        .hero {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="index.html">AnimeVerse</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="characters.html">Characters</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="authors.html">Authors</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <img class="hero" src="https://wallpapercave.com/wp/wp8984736.jpg" alt="Anime Banner">
+
+    <!-- CONTENT -->
+    <div class="container py-5">
+
+        <h2 class="text-center mb-5 animate__animated animate__lightSpeedInLeft">
+            Popular Anime Collection
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- Naruto -->
+            <div class="col-md-4">
+                <div class="card p-3 text-center animate__animated animate__slideInLeft">
+                    <h4>Naruto</h4>
+                    <img src="C:\Users\SANTHOSH\OneDrive\Documents\FET\Project and Exp-20\naruto.jpg"
+                        class="img-fluid rounded my-3">
+                    <p>A ninja journey of dreams, friendship, and perseverance.</p>
+                    <div class="d-flex justify-content-around">
+                        <button class="btn btn-like">Like</button>
+                        <button class="btn btn-share">Share</button>
+                        <a href="characters.html" class="btn btn-post">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- One Piece -->
+            <div class="col-md-4">
+                <div class="card p-3 text-center animate__animated animate__slideInLeft">
+                    <h4>One Piece</h4>
+                    <img src="C:\Users\SANTHOSH\OneDrive\Documents\FET\Project and Exp-20\onepiece.jpg"
+                        class="img-fluid rounded my-3">
+                    <p>A pirate adventure about freedom and friendship.</p>
+                    <div class="d-flex justify-content-around">
+                        <button class="btn btn-like">Like</button>
+                        <button class="btn btn-share">Share</button>
+                        <a href="characters.html" class="btn btn-post">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Demon Slayer -->
+            <div class="col-md-4">
+                <div class="card p-3 text-center animate__animated animate__slideInLeft">
+                    <h4>Demon Slayer</h4>
+                    <img src="C:\Users\SANTHOSH\OneDrive\Documents\FET\Project and Exp-20\DMslayer.jpg"
+                        class="img-fluid rounded my-3">
+                    <p>Stylish sword fights mixed with deep emotions.</p>
+                    <div class="d-flex justify-content-around">
+                        <button class="btn btn-like">Like</button>
+                        <button class="btn btn-share">Share</button>
+                        <a href="characters.html" class="btn btn-post">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Baki -->
+            <div class="col-md-6">
+                <div class="card p-3 text-center animate__animated animate__slideInLeft">
+                    <h4>Baki</h4>
+                    <img src="C:\Users\SANTHOSH\OneDrive\Documents\FET\Project and Exp-20\Baki.jpg"
+                        class="img-fluid rounded my-3">
+                    <p>Extreme martial arts and raw power battles.</p>
+                    <a href="characters.html" class="btn read-cartoon">Read More</a>
+                </div>
+            </div>
+
+            <!-- Death Note -->
+            <div class="col-md-6">
+                <div class="card p-3 text-center animate__animated animate__slideInLeft">
+                    <h4>Death Note</h4>
+                    <img src="C:\Users\SANTHOSH\OneDrive\Documents\FET\Project and Exp-20\DNote.jpg"
+                        class="img-fluid rounded my-3">
+                    <p>A psychological battle between justice and intelligence.</p>
+                    <a href="characters.html" class="btn read-series">Read More</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
